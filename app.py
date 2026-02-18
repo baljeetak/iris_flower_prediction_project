@@ -90,4 +90,4 @@ if st.button("🔍 Predict Species"):
         <div class="result-card">
             <h4 style="color: #2e7d32; font-size: 48px; margin: 10px 0;">{prediction}</h4>
         </div>
-    """, unsafe_allow_html=True)
+    """, unsafe_allow_html=True) 
